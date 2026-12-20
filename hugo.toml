@@ -1,5 +1,6 @@
 
 baseURL = 'https://bwitishjack.github.io/quickstart/'
+canonifyURLs = true
 locale = 'en-us'
 title = 'Jack Barsotti | Mechanical Engineering Portfolio'
 
@@ -84,7 +85,5 @@ title = 'Jack Barsotti | Mechanical Engineering Portfolio'
   [markup.goldmark.extensions.passthrough.delimiters]
     block = [['\[' , '\]'], ['$$', '$$']]
     inline = [['\(', '\)'], ['$','$']]
-
-canonifyURLs = true
 
 
