@@ -1,0 +1,40 @@
+section:
+  name: About
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+
+designation: Mechanical Engineering Student | Robotics, Design & Fabrication
+
+summary: |
+  I am a mechanical engineering student at the University of Pennsylvania
+  pursuing a minor in Mathematics. I enjoy tackling challenging engineering
+  problems through a combination of mechanical design, programming,
+  electronics, and hands-on fabrication.
+
+  My experience ranges from designing and manufacturing custom mechanical
+  systems to developing embedded electronics, robotic platforms, and
+  experimental fabrication techniques. Through research, student engineering
+  teams, and independent projects, I have developed a particular interest
+  in robotics, mechatronics, and the intersection of hardware and software.
+
+socialLinks:
+  - name: Email
+    icon: "fas fa-envelope"
+    url: "mailto:jackbarsotti06@gmail.com"
+
+  - name: LinkedIn
+    icon: "fab fa-linkedin"
+    url: "YOUR_LINKEDIN_URL"
+
+  - name: GitHub
+    icon: "fab fa-github"
+    url: "YOUR_GITHUB_URL"
+
+resourceLinks:
+  - title: "Download My Resume"
+    url: "files/resume.pdf"
+badges: []
+

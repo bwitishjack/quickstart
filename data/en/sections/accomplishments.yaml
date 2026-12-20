@@ -1,0 +1,56 @@
+section:
+  name: Awards & Recognition
+  id: accomplishments
+  enable: true
+  weight: 7
+  showOnNavbar: true
+
+accomplishments:
+  - name: Hoesley Digital Literacy Fellowship
+    timeline: "2026"
+    organization:
+      name: Fellowship
+    courseOverview: "Selected as a recipient of the Hoesley Digital Literacy Fellowship."
+
+  - name: J. Stephen Duerr Undergraduate Scholarship
+    timeline: "2026"
+    organization:
+      name: Society of Plastics Engineers
+    courseOverview: "Recipient of the Society of Plastics Engineers undergraduate scholarship."
+
+  - name: Student Choice Award — Best Design
+    timeline: "Sterling Engine"
+    organization:
+      name: Project Recognition
+    courseOverview: "Recognized for the design of a custom Sterling engine featuring eight individually designed and manufactured components."
+
+  - name: Second Place — Speed
+    timeline: "Sterling Engine"
+    organization:
+      name: Project Recognition
+    courseOverview: "Earned second place in the Speed category for the Sterling engine project."
+
+  - name: National Merit Scholar
+    timeline: "2024"
+    organization:
+      name: National Merit
+    courseOverview: "Recognized as a National Merit Scholar."
+
+  - name: National Hispanic Recognition Program Award
+    timeline: "2023"
+    organization:
+      name: College Board
+    courseOverview: "Recipient of the National Hispanic Recognition Program Award."
+
+  - name: Eagle Scout
+    timeline: "2022"
+    organization:
+      name: Boy Scouts of America
+    courseOverview: "Earned the rank of Eagle Scout."
+
+  - name: Order of the Arrow
+    timeline: "2022"
+    organization:
+      name: Boy Scouts of America
+    courseOverview: "Recognized through the Order of the Arrow."
+

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#edf2f8"/>
+  <rect x="35" y="35" width="1130" height="680" rx="24" fill="none" stroke="#8ba2bd" stroke-width="4" stroke-dasharray="14 12"/>
+  <g fill="none" stroke="#52769c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 420 L900 420 L900 470 L300 470 Z"/>
+    <path d="M350 420 L350 250 L850 250 L850 420"/>
+    <path d="M350 250 L600 130 L850 250"/>
+    <path d="M450 420 L450 470 M750 420 L750 470"/>
+  </g>
+  <text x="600" y="555" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#294866">CAD and Spatial Design</text>
+  <text x="600" y="610" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#52769c">PROJECT IMAGE PLACEHOLDER</text>
+</svg>

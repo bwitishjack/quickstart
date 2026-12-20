@@ -1,0 +1,41 @@
+section:
+  name: Selected Academic Projects
+  id: coursework
+  enable: true
+  weight: 3
+  showOnNavbar: true
+  template: sections/coursework.html
+
+projects:
+  - name: Savonius Vertical-Axis Wind Turbine
+    course: MEAM 3470
+    url: /coursework/savonius-wind-turbine/
+    status: Featured
+    summary: Designed, fabricated, and tested a Savonius wind turbine, iterating from an underperforming prototype to a redesigned rotor that produced 6.63 W of peak electrical power.
+
+  - name: Water Tower, Pump & Nozzle System
+    course: MEAM 3470
+    url: /coursework/water-tower-nozzle/
+    status: Featured
+    summary: Designed and fabricated a stable water tower, characterized pump and nozzle performance, and optimized water delivery for a fluid mechanics competition.
+
+  - name: Tension Strap Design and FEA
+    url: /coursework/tension-strap-fea/
+    course: MEAM 2470
+    summary: Mechanical design and finite element analysis project.
+
+  - name: Bottle Rocket Design and Trajectory Modeling
+    course: MEAM 2480
+    url: /coursework/bottle-rocket-trajectory-modeling/
+    summary: Designed and refined a butane-powered water rocket, developing a thermodynamic propulsion and trajectory model with experimental calibration and parameter optimization.
+  - name: Catapult Design and Trajectory Modeling
+    url: /coursework/catapult-trajectory-modeling/
+    course: MEAM 2480
+    summary: Designed an adjustable rubber-band-powered catapult and developed a Python projectile model incorporating aerodynamic drag, numerical trajectory simulation, and accelerometer-based calibration.
+
+
+  - name: PID Control of a Motorized Mechanical System
+    course: MEAM 3200
+    url: /coursework/meam-3200-pid/
+    status: Featured
+    summary: Implemented and tuned a PID controller in MATLAB, then transferred it to physical hardware. Evaluated system response under disturbances and sensor noise, iterating gains to achieve faster, more stable position control.

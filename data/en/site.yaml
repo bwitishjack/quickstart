@@ -1,0 +1,16 @@
+copyright: "© 2026 Jack Barsotti"
+
+description: >
+  Jack Barsotti's mechanical engineering portfolio, featuring projects
+  in robotics, mechanical design, electronics, and fabrication.
+
+disclaimer: ""
+
+customMenus: []
+
+openGraph:
+  title: "Jack Barsotti | Mechanical Engineering Portfolio"
+  type: website
+  description: "Mechanical Engineering Student | Robotics, Design & Fabrication"
+  image: "images/author/jack.png"
+  url: "https://jackbarsotti.org/"

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#f3f6fa"/>
+  <rect x="42" y="42" width="1116" height="591" rx="18" fill="none" stroke="#9aacc2" stroke-width="3" stroke-dasharray="12 10"/>
+  <g fill="none" stroke="#426b98" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M390 330 H810"/>
+    <path d="M600 190 V470"/>
+    <circle cx="600" cy="330" r="112"/>
+    <path d="M520 330 H680 M600 250 V410"/>
+  </g>
+  <text x="600" y="535" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="600" fill="#263d59">PID Controller</text>
+  <text x="600" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#60758e">MATLAB implementation and control architecture</text>
+  <text x="600" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="4" fill="#60758e">PROJECT IMAGE PLACEHOLDER</text>
+</svg>

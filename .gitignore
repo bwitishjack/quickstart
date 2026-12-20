@@ -1,0 +1,30 @@
+# Large original videos retained locally
+static/images/projects/meteor-hammer/Jack.mp4
+static/images/projects/quakerbots/ScreenRecording_09-06-2025 12-36-22_1 (1).MP4
+
+# Local development and generated files
+themes/toha-backup/
+themes/ananke/
+node_modules/
+public/
+resources/
+backups/
+
+# Local backup material
+portfolio-projects-backup/
+water-tower-backup-*/
+experiences.yaml.backup
+
+# Hugo-generated files
+.hugo_build.lock
+
+# Local backup files
+content/coursework/tension-strap-fea.md.backup-*
+
+# Original high-resolution videos retained locally
+static/images/projects/meteor-hammer/Jack.mp4
+static/images/projects/quakerbots/ScreenRecording_09-06-2025 12-36-22_1 (1).MP4
+static/images/projects/quakerbots/IMG_7470.mp4
+
+# Local editor configuration
+/assets/jsconfig.json

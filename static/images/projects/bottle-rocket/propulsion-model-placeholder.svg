@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#edf3f9"/>
+  <rect x="35" y="35" width="1130" height="605" rx="20" fill="none" stroke="#4779a8" stroke-width="3" stroke-dasharray="12 10"/>
+  <g fill="#244b70" text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="600" y="290" font-size="42" font-weight="bold">Propulsion Model</text>
+    <text x="600" y="350" font-size="23">Butane thermodynamics and variable-mass thrust</text>
+    <text x="600" y="410" font-size="18" fill="#71869a">PROJECT IMAGE PLACEHOLDER</text>
+  </g>
+</svg>

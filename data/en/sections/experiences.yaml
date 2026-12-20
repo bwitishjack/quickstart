@@ -1,0 +1,105 @@
+section:
+  name: Experience & Leadership
+  id: experiences
+  enable: true
+  weight: 5
+  showOnNavbar: true
+
+experiences:
+  - company:
+      name: University of Pennsylvania
+      url: "https://www.upenn.edu/"
+      location: Philadelphia, PA
+      overview: "Academic research, teaching, and student programming at the University of Pennsylvania."
+    positions:
+      - designation: "PURM Research Fellow - Dexterous Robot Manipulation"
+        start: "Summer 2026"
+        end: "Summer 2026"
+        responsibilities:
+          - Selected for a competitive undergraduate research fellowship within the GRASP Lab.
+          - Contributed to research enabling a 3D printer to perform contact-rich manipulation.
+          - Worked with simulation, machine learning, computer vision, and embedded system control.
+          - Designed custom mechanical components and contributed to software development, debugging, and system integration.
+      - designation: "Teaching Assistant - Engineering Electromagnetics"
+        start: "Spring 2026"
+        end: "Spring 2026"
+        responsibilities:
+          - Led course recitations and supported student learning.
+          - Graded homework and examinations.
+          - Provided in-person and online academic support.
+      - designation: "PennGreen Freshman Pre-Orientation Leader"
+        start: "August 2025"
+        end: "August 2025"
+        responsibilities:
+          - Collaborated with other student leaders to plan and run orientation activities.
+          - Served as a resource for incoming University of Pennsylvania students.
+
+  - company:
+      name: Pennsylvania Governor's School for the Sciences
+      location: Pennsylvania
+      overview: "A summer academic program focused on advanced science and mathematics."
+    positions:
+      - designation: "Mathematics Teaching Assistant & Resident Counselor"
+        start: "Summer 2025"
+        end: "Summer 2025"
+        responsibilities:
+          - Supported instruction in discrete mathematics and graph theory.
+          - Mentored two student research projects.
+          - Provided academic and personal support as a resident counselor.
+          - Organized and led community-building activities on and off campus.
+
+  - company:
+      name: QuakerBots
+      location: University of Pennsylvania - Philadelphia, PA
+      overview: "Penn's student combat robotics organization, which I founded to promote hands-on engineering through competitive robotics."
+    positions:
+      - designation: "President & Founder"
+        start: "2024"
+        end: ""
+        responsibilities:
+          - Founded and led Penn's combat robotics organization.
+          - Led teams in the design, construction, and programming of seven combat robots across the 1-12 lb weight classes for GSCRL and NHRL competitions.
+          - Organized mechanical design and fabrication using Onshape, 3D printing, and precision machining.
+          - Grew participation from 8 to 20 members and secured university recognition, support, and funding.
+          - Piloted a community outreach program.
+
+  - company:
+      name: PennAir - Aerial Robotics Team
+      location: University of Pennsylvania - Philadelphia, PA
+      overview: "Student engineering team developing autonomous aerial robotics platforms."
+    positions:
+      - designation: "R&D and Advanced Team Member"
+        start: "2024"
+        end: ""
+        responsibilities:
+          - Developed and implemented procedures for durability testing and flight testing.
+          - Created and programmed a sensor black box for flight data collection.
+          - Collaborated on the team's first carbon-fiber wings using CNC routing and composite manufacturing techniques.
+
+  - company:
+      name: Penn Marching Band
+      location: University of Pennsylvania - Philadelphia, PA
+      overview: "Member of the university marching band, contributing to musical performance, leadership, and show development."
+    positions:
+      - designation: "Drumline Section Leader & Show-writing Chair"
+        start: "2025"
+        end: ""
+        responsibilities:
+          - Served as a leader within the drumline, playing xylophone, bass drum, and cymbals.
+          - Wrote halftime shows and contributed to musical and visual performance design.
+          - Designed, built, and tested custom music mounts for four instruments.
+
+  - company:
+      name: Penn Theater
+      location: University of Pennsylvania - Philadelphia, PA
+      overview: "Student theater productions involving technical design, fabrication, and stage production."
+    positions:
+      - designation: "Technical Director"
+        start: "2026"
+        end: ""
+        responsibilities:
+          - Led set, lighting, and sound design for theater productions.
+          - Used CAD software to plan and develop technical production elements.
+          - Directed construction of large elevated platforms and rotating walls, emphasizing functionality and safety.
+          - Contributed to technical production across 12 shows.
+

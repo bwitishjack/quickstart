@@ -1,0 +1,14 @@
+name: "Jonathan (Jack) Barsotti"
+nickname: "Jack"
+greeting: "Hi, I'm"
+image: "images/author/jack.png"
+
+contactInfo:
+  email: "jackbarsotti06@gmail.com"
+  phone: "(484) 588-1064"
+
+summary:
+  - Mechanical Engineering Student at the University of Pennsylvania
+  - Robotics, Mechanical Design & Fabrication
+  - Mathematics Minor
+  - Robotics Research and Embedded Systems

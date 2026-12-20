@@ -1,0 +1,24 @@
+section:
+  name: Education
+  id: education
+  enable: true
+  weight: 6
+  showOnNavbar: true
+  template: sections/education.html
+
+degrees:
+  - name: Bachelor of Science in Engineering
+    icon: fa-graduation-cap
+    timeframe: "Expected 2028"
+    institution:
+      name: University of Pennsylvania - School of Engineering and Applied Science
+      url: "https://www.upenn.edu/"
+    grade:
+      scale: GPA
+      achieved: 3.99
+      outOf: 4.0
+    extracurricularActivities:
+      - Mechanical Engineering major
+      - Mathematics minor
+      - CAD Design Associate certification in SolidWorks
+

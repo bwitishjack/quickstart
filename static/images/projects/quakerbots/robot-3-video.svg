@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f6fa"/>
+      <stop offset="100%" stop-color="#dce5f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="35" y="35" width="1130" height="730" rx="18"
+        fill="none" stroke="#8296ad" stroke-width="3" stroke-dasharray="12 10"/>
+  <g fill="none" stroke="#476786" stroke-width="8" opacity=".7">
+    <path d="M400 440 L470 330 L730 330 L800 440 Z"/>
+    <circle cx="465" cy="455" r="55"/>
+    <circle cx="735" cy="455" r="55"/>
+    <path d="M600 330 L600 250 M550 250 L650 250"/>
+  </g>
+  <text x="600" y="570" text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="38"
+        font-weight="bold" fill="#263c55">Robot 3 Video</text>
+  <text x="600" y="620" text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="22" fill="#52677e">Replace with combat or testing footage</text>
+  <text x="600" y="710" text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="17"
+        letter-spacing="3" fill="#71859b">VIDEO PLACEHOLDER</text>
+</svg>

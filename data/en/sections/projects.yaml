@@ -1,0 +1,59 @@
+section:
+  name: Featured Engineering Projects
+  id: projects
+  enable: true
+  weight: 2
+  showOnNavbar: true
+
+buttons:
+  - name: All
+    filter: "all"
+  - name: Robotics
+    filter: "robotics"
+  - name: Mechanical Design
+    filter: "mechanical"
+  - name: Electronics
+    filter: "electronics"
+  - name: Fabrication
+    filter: "fabrication"
+
+projects:
+  - name: QuakerBots Combat Robotics
+    role: Founder & Mechanical Design Lead
+    summary: "Founded and led Penn's combat robotics organization, developing seven competition robots through mechanical design, fabrication, and programming."
+    url: "/projects/quakerbots/"
+    target: self
+    tags: ["robotics", "mechanical", "fabrication"]
+
+  - name: Sterling Engine
+    role: Mechanical Design & Fabrication
+    summary: "Designed and manufactured an eight-part Sterling engine using SolidWorks, CNC programming, milling, and turning."
+    url: "/projects/sterling-engine/"
+    target: self
+    tags: ["mechanical", "fabrication"]
+
+  - name: Meteor Hammer Instrument
+    role: Embedded Systems Developer
+    summary: "Built an interactive musical instrument combining physical sensors, a microcontroller, and machine-learning-driven musical output."
+    url: "/projects/meteor-hammer/"
+    target: self
+    tags: ["electronics", "programming"]
+
+  - name: Klipper 3D Printer Teleoperation
+    role: Robotics Software Developer
+    summary: "Developing a real-time teleoperation interface connecting an external trajectory source to a CoreXY 3D printer."
+    url: "/projects/klipper-teleoperation/"
+    target: self
+    tags: ["robotics", "programming", "electronics"]
+
+
+
+  - name: Custom 3D-Printed Instrument Mounts
+    role: CAD Design & Fabrication
+    target: self
+    url: /projects/custom-3d-printed-instrument-mounts/
+    summary: Designed in SolidWorks and independently fabricated custom 3D-printed phone mounts for four marching percussion instruments, including dedicated iPhone stands and GoPro-style phone-clamp interfaces.
+    tags:
+      - mechanical
+      - fabrication
+      - cad

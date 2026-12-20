@@ -1,0 +1,100 @@
+{{- $id := .Get "id" -}}
+{{- $sources := split (.Get "videos") "," -}}
+{{- $labels := split (.Get "labels") "|" -}}
+{{- $poster := .Get "poster" -}}
+
+<div class="video-switcher" id="{{ $id }}">
+  <div class="video-switcher-buttons" role="group" aria-label="Choose a video">
+    {{- range $index, $source := $sources }}
+      {{- $label := printf "Video %d" (add $index 1) -}}
+      {{- if lt $index (len $labels) }}
+        {{- $label = index $labels $index -}}
+      {{- end }}
+      <button
+        type="button"
+        class="video-switcher-button{{ if eq $index 0 }} active{{ end }}"
+        data-video-src="{{ strings.TrimSpace $source }}"
+        aria-pressed="{{ if eq $index 0 }}true{{ else }}false{{ end }}">
+        {{ $label }}
+      </button>
+    {{- end }}
+  </div>
+
+  <video
+    class="video-switcher-player"
+    controls
+    playsinline
+    preload="metadata"
+    src="{{ index $sources 0 | strings.TrimSpace }}"
+    {{ with $poster }}poster="{{ . }}"{{ end }}>
+    Your browser does not support HTML5 video.
+  </video>
+</div>
+
+<style>
+.video-switcher {
+  margin: 1.5rem 0 2rem;
+}
+
+.video-switcher-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 0.8rem;
+}
+
+.video-switcher-button {
+  border: 1px solid #2563a6;
+  border-radius: 6px;
+  padding: 0.55rem 1rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+
+.video-switcher-button.active {
+  background: #2563a6;
+  color: white;
+}
+
+.video-switcher-player {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  background: #111;
+  border-radius: 8px;
+}
+</style>
+
+<script>
+(function () {
+  if (window.__quakerbotsVideoSwitcherInstalled) return;
+  window.__quakerbotsVideoSwitcherInstalled = true;
+
+  document.addEventListener("click", function (event) {
+    const button = event.target.closest(".video-switcher-button");
+    if (!button) return;
+
+    const gallery = button.closest(".video-switcher");
+    if (!gallery) return;
+
+    const player = gallery.querySelector(".video-switcher-player");
+    const source = button.getAttribute("data-video-src");
+
+    if (!player || !source) return;
+
+    gallery.querySelectorAll(".video-switcher-button").forEach(function (item) {
+      item.classList.remove("active");
+      item.setAttribute("aria-pressed", "false");
+    });
+
+    button.classList.add("active");
+    button.setAttribute("aria-pressed", "true");
+
+    player.pause();
+    player.src = source;
+    player.load();
+  });
+})();
+</script>

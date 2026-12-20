@@ -1,0 +1,151 @@
+{{- $images := split (.Get "images") "," -}}
+{{- $captions := split (.Get "captions" | default "") "|" -}}
+{{- $id := printf "gallery-%d" .Ordinal -}}
+
+<div class="portfolio-gallery" id="{{ $id }}">
+  <div class="gallery-stage">
+    {{- range $i, $src := $images }}
+      <img class="gallery-slide{{ if eq $i 0 }} active{{ end }}"
+           src="{{ strings.TrimSpace $src }}"
+           alt="{{ if lt $i (len $captions) }}{{ index $captions $i }}{{ else }}Gallery image {{ add $i 1 }}{{ end }}"
+           loading="{{ if eq $i 0 }}eager{{ else }}lazy{{ end }}">
+    {{- end }}
+    <button class="gallery-arrow gallery-prev" aria-label="Previous image">&#10094;</button>
+    <button class="gallery-arrow gallery-next" aria-label="Next image">&#10095;</button>
+    <button class="gallery-expand" aria-label="View full size">⛶</button>
+    <div class="gallery-counter">1 / {{ len $images }}</div>
+  </div>
+  <div class="gallery-caption"></div>
+  <div class="gallery-thumbnails">
+    {{- range $i, $src := $images }}
+      <button class="gallery-thumb{{ if eq $i 0 }} active{{ end }}"
+              data-index="{{ $i }}" aria-label="Show image {{ add $i 1 }}">
+        <img src="{{ strings.TrimSpace $src }}" alt="" loading="lazy">
+      </button>
+    {{- end }}
+  </div>
+  <dialog class="gallery-lightbox">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+    <img class="lightbox-image" src="" alt="">
+    <button class="lightbox-next" aria-label="Next image">&#10095;</button>
+    <div class="lightbox-caption"></div>
+  </dialog>
+</div>
+
+<style>
+.portfolio-gallery { margin: 2rem 0 3rem; }
+.gallery-stage {
+  position: relative; aspect-ratio: 16 / 10; background: #111827;
+  border-radius: 12px; overflow: hidden;
+}
+.gallery-slide { display: none; width: 100%; height: 100%; object-fit: contain; cursor: zoom-in; }
+.gallery-slide.active { display: block; }
+.gallery-arrow, .gallery-expand, .lightbox-close, .lightbox-prev, .lightbox-next {
+  position: absolute; border: 0; border-radius: 50%; color: white;
+  background: rgba(15, 23, 42, .75); cursor: pointer; z-index: 2;
+  width: 42px; height: 42px; font-size: 20px;
+}
+.gallery-prev { left: 14px; top: 50%; transform: translateY(-50%); }
+.gallery-next { right: 14px; top: 50%; transform: translateY(-50%); }
+.gallery-expand { right: 14px; top: 14px; }
+.gallery-counter {
+  position: absolute; bottom: 12px; right: 14px; color: white;
+  background: rgba(15,23,42,.75); padding: 5px 10px;
+  border-radius: 6px; font-size: 13px;
+}
+.gallery-caption { min-height: 28px; text-align: center; padding: 10px 0; color: #64748b; }
+.gallery-thumbnails { display: flex; gap: 10px; overflow-x: auto; padding: 5px 2px 12px; }
+.gallery-thumb {
+  flex: 0 0 100px; height: 70px; padding: 3px;
+  border: 2px solid transparent; border-radius: 7px;
+  background: transparent; cursor: pointer; opacity: .65;
+}
+.gallery-thumb.active { border-color: #2563eb; opacity: 1; }
+.gallery-thumb img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+.gallery-lightbox {
+  width: min(95vw, 1400px); height: min(92vh, 950px);
+  max-width: none; max-height: none; padding: 55px 65px 45px;
+  border: 0; border-radius: 12px; background: #0b1120; color: white; overflow: hidden;
+}
+.gallery-lightbox::backdrop { background: rgba(0,0,0,.9); }
+.lightbox-image { display: block; width: 100%; height: calc(100% - 35px); object-fit: contain; }
+.lightbox-close { top: 12px; right: 14px; font-size: 28px; }
+.lightbox-prev { left: 12px; top: 50%; }
+.lightbox-next { right: 12px; top: 50%; }
+.lightbox-caption { text-align: center; padding-top: 8px; }
+@media (max-width: 600px) {
+  .gallery-stage { aspect-ratio: 4 / 3; }
+  .gallery-thumb { flex-basis: 75px; height: 55px; }
+  .gallery-lightbox { padding: 50px 45px 35px; }
+}
+</style>
+
+<script>
+(() => {
+  const root = document.getElementById('{{ $id }}');
+  if (!root || root.dataset.initialized) return;
+  root.dataset.initialized = 'true';
+
+  const slides = [...root.querySelectorAll('.gallery-slide')];
+  const thumbs = [...root.querySelectorAll('.gallery-thumb')];
+  const caption = root.querySelector('.gallery-caption');
+  const counter = root.querySelector('.gallery-counter');
+  const dialog = root.querySelector('.gallery-lightbox');
+  const lightboxImage = root.querySelector('.lightbox-image');
+  const lightboxCaption = root.querySelector('.lightbox-caption');
+  let current = 0;
+
+  const captions = [
+    {{- range $i, $src := $images -}}
+      {{- if $i }},{{ end -}}
+      {{- if lt $i (len $captions) -}}
+        {{ index $captions $i | jsonify | safeJS }}
+      {{- else -}}
+        {{ printf "Image %d" (add $i 1) | jsonify | safeJS }}
+      {{- end -}}
+    {{- end -}}
+  ];
+
+  function show(index) {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
+    thumbs.forEach((thumb, i) => thumb.classList.toggle('active', i === current));
+    caption.textContent = captions[current];
+    counter.textContent = `${current + 1} / ${slides.length}`;
+    if (dialog.open) updateLightbox();
+  }
+
+  function updateLightbox() {
+    lightboxImage.src = slides[current].src;
+    lightboxImage.alt = slides[current].alt;
+    lightboxCaption.textContent = captions[current];
+  }
+
+  root.querySelector('.gallery-prev').addEventListener('click', () => show(current - 1));
+  root.querySelector('.gallery-next').addEventListener('click', () => show(current + 1));
+  thumbs.forEach((thumb, i) => thumb.addEventListener('click', () => show(i)));
+
+  function openLightbox() {
+    updateLightbox();
+    dialog.showModal();
+  }
+
+  slides.forEach(slide => slide.addEventListener('click', openLightbox));
+  root.querySelector('.gallery-expand').addEventListener('click', openLightbox);
+  root.querySelector('.lightbox-prev').addEventListener('click', () => show(current - 1));
+  root.querySelector('.lightbox-next').addEventListener('click', () => show(current + 1));
+  root.querySelector('.lightbox-close').addEventListener('click', () => dialog.close());
+
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') show(current - 1);
+    if (event.key === 'ArrowRight') show(current + 1);
+  });
+
+  show(0);
+})();
+</script>

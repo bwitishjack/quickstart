@@ -1,0 +1,61 @@
+section:
+  name: Technical Skills
+  id: skills
+  enable: true
+  weight: 4
+  showOnNavbar: true
+  filter: true
+
+buttons:
+  - name: All
+    filter: "all"
+  - name: CAD & Design
+    filter: "cad"
+  - name: Manufacturing
+    filter: "manufacturing"
+  - name: Programming
+    filter: "programming"
+  - name: Electronics
+    filter: "electronics"
+
+skills:
+  - name: SolidWorks
+    summary: "3D CAD modeling and mechanical design; CAD Design Associate certification."
+    categories: ["cad"]
+
+  - name: Onshape
+    summary: "3D CAD modeling and collaborative mechanical design."
+    categories: ["cad"]
+
+  - name: Cura
+    summary: "3D printing preparation and slicing."
+    categories: ["manufacturing"]
+
+  - name: 3D Printing
+    summary: "Additive manufacturing and prototype development."
+    categories: ["manufacturing"]
+
+  - name: Laser Cutting
+    summary: "Digital fabrication and component manufacturing."
+    categories: ["manufacturing"]
+
+  - name: Precision Machining
+    summary: "Manual milling, turning, and machining of metal components."
+    categories: ["manufacturing"]
+
+  - name: CNC Programming
+    summary: "CNC programming for mechanical component manufacturing."
+    categories: ["manufacturing", "programming"]
+
+  - name: Python
+    summary: "Engineering software, automation, and hardware interfaces."
+    categories: ["programming"]
+
+  - name: C++
+    summary: "Programming for embedded systems and engineering applications."
+    categories: ["programming", "electronics"]
+
+  - name: Arduino
+    summary: "Microcontroller programming, sensors, and embedded electronics."
+    categories: ["electronics", "programming"]
+

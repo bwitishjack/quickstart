@@ -1,0 +1,54 @@
+{{ define "navbar" }}
+  {{ partial "navigators/navbar.html" . }}
+{{ end }}
+
+{{ define "content" }}
+<section class="content-section" id="content-section">
+  <div class="content">
+    <div class="container p-3 p-lg-4 read-area">
+      <div class="page-content">
+
+        <a href="{{ printf "%s#projects" site.Home.RelPermalink }}" class="btn btn-outline-info btn-sm mb-4">
+          <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+
+        <header class="mb-4">
+          <h1>{{ .Title }}</h1>
+
+          {{ with .Params.role }}
+            <p class="lead text-muted mb-2">{{ . }}</p>
+          {{ end }}
+
+          {{ with .Params.status }}
+            <span class="badge bg-info text-dark">{{ . }}</span>
+          {{ end }}
+
+          {{ with .Params.tags }}
+            <div class="project-tags-holder mt-3">
+              {{ range . }}
+                <span class="btn badge btn-info me-1">{{ . }}</span>
+              {{ end }}
+            </div>
+          {{ end }}
+        </header>
+
+        <hr />
+
+        <article class="post-content" id="post-content">
+          {{ .Content }}
+        </article>
+
+        <hr />
+
+        <a href="{{ printf "%s#projects" site.Home.RelPermalink }}" class="btn btn-outline-info">
+          <i class="fas fa-arrow-left"></i> Back to All Projects
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{ define "sidebar" }}{{ end }}
+{{ define "toc" }}{{ end }}
