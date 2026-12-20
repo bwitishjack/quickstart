@@ -1,5 +1,5 @@
 
-baseURL = 'https://bwitishjack.github.io/quickstart/'
+baseURL = 'https://jackbarsotti.org/'
 canonifyURLs = true
 locale = 'en-us'
 title = 'Jack Barsotti | Mechanical Engineering Portfolio'

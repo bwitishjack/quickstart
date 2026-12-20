@@ -64,7 +64,7 @@ jobs:
         run: npm ci
 
       - name: Build website
-        run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/" --baseURL "${{ steps.pages.outputs.base_url }}/"
+        run: hugo --gc --minify --baseURL "https://jackbarsotti.org/"
 
       - name: Verify generated project pages
         run: |
