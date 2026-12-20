@@ -64,7 +64,14 @@ jobs:
         run: npm ci
 
       - name: Build website
-        run: hugo --gc --minify
+        run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+
+      - name: Verify generated project pages
+        run: |
+          test -f public/projects/quakerbots/index.html
+          test -f public/projects/sterling-engine/index.html
+          test -f public/coursework/catapult-trajectory-modeling/index.html
+          test -f public/coursework/savonius-wind-turbine/index.html
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v5
@@ -83,4 +90,5 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
 
