@@ -1,5 +1,5 @@
 
-baseURL = 'https://jackbarsotti.org/'
+baseURL = 'https://bwitishjack.github.io/quickstart/'
 locale = 'en-us'
 title = 'Jack Barsotti | Mechanical Engineering Portfolio'
 
@@ -84,3 +84,4 @@ title = 'Jack Barsotti | Mechanical Engineering Portfolio'
   [markup.goldmark.extensions.passthrough.delimiters]
     block = [['\[' , '\]'], ['$$', '$$']]
     inline = [['\(', '\)'], ['$','$']]
+
