@@ -1,7 +1,7 @@
 name: Build and deploy Hugo portfolio
 
 env:
-  DART_SASS_VERSION: 2.1.0
+  DART_SASS_VERSION: 1.89.2
   GO_VERSION: 1.27.5
   HUGO_VERSION: 0.172.3
   NODE_VERSION: 26.15.1
@@ -83,3 +83,4 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
